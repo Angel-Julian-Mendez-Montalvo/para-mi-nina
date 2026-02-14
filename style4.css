@@ -1,0 +1,73 @@
+body {
+    background-color: #ffc0cb; /* Rosa claro */
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+@keyframes latido {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.contenedor-principal {
+    flex: 1; /* Empuja el footer hacia abajo */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.foto-vertical {
+    max-width: 300px; /* Ajusta el ancho según prefieras */
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    border: 5px solid white;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #d81b60; /* Un rosa más fuerte para el texto */
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px white;
+}
+
+.botones-container {
+    display: flex;
+    gap: 15px; /* Espacio entre botones */
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn {
+    animation: latido 2s infinite; /* El botón "late" suavemente */
+    padding: 15px 30px;
+    background-color: #ff4b5c;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: transform 0.3s, background 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.btn:hover {
+    background-color: #ff1f35;
+    transform: scale(1.1); /* Efecto de que crece al pasar el mouse */
+}
+
+footer {
+    padding: 20px;
+    color: #555;
+    font-size: 0.9rem;
+}

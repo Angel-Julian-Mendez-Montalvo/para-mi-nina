@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.controls {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+canvas {
+  position: absolute;
+}
+
+svg {
+  position: absolute;
+  display: none;
+}
+
+@keyframes latido {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.btn-regresar {
+    animation: latido 2s infinite; /* El botón "late" suavemente */
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ff4b5c; /* Un color rojo/rosa para el tema de amor */
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-family: sans-serif;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-regresar:hover {
+    background-color: #ff1f35; /* Cambia de color al pasar el mouse */
+}
